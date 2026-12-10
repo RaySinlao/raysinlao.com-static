@@ -172,3 +172,9 @@
 .home-page .operating-proof>p:not(.eyebrow) { max-width: 620px; color: var(--body-copy); font-size: 17px; line-height: 1.6; margin-bottom: 6px; }
 .home-page .case-story dt { margin-top: 18px; }
 .home-page .case-metrics { border-top: 1px solid var(--line); padding-top: 22px; }
+
+.home-page .section-jumps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 22px; max-width: 620px; }
+.home-page .section-jumps a { display: flex; justify-content: center; align-items: center; min-height: 44px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px; line-height: 1.4; }
+.home-page .section-jumps a:last-child { color: var(--ink); background: var(--orange); border-color: var(--orange); font-weight: 600; }
+.home-page .company-description { max-width: 720px; color: var(--body-copy); font-size: 17px; line-height: 1.65; margin: 22px 0 30px; }
+@media (min-width: 600px) { .home-page .section-jumps { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

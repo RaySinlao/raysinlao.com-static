@@ -1,6 +1,6 @@
 // Attribution is limited to known link placements; no visitor ID or separate collector.
 (() => {
-  const placements = new Set(['hero','help','work','closing','sticky','menu','about','contact','linkedin','youtube','x']);
+  const placements = new Set(['hero','page-nav','help','work','closing','sticky','menu','about','contact','linkedin','youtube','x']);
   const requested = new URLSearchParams(location.search).get('from');
   const entryPoint = placements.has(requested) ? requested : 'direct';
   document.querySelectorAll('[data-typeform]').forEach(frame => {

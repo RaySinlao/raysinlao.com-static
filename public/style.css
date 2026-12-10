@@ -688,3 +688,5 @@ input:focus, textarea:focus, select:focus { border-color: var(--orange); backgro
   .application-page .formpage { padding-top: 32px; }
   .application-page .typeform-container iframe { height: max(560px, calc(100svh - 225px)); }
 }
+
+.application-page .application-expectation { color: var(--muted); font-size: 14px; line-height: 1.6; margin-top: 18px; }
