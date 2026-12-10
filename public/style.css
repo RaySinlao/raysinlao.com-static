@@ -673,3 +673,18 @@ input:focus, textarea:focus, select:focus { border-color: var(--orange); backgro
 .typeform-note a { text-decoration: underline; }
 .contact-direct { padding-block: 28px; margin-top: 28px; border-top: 1px solid var(--line); }
 .contact-direct p { color: var(--muted); }
+
+/* Keep the first application question close to the top on mobile. */
+.application-page>header { padding-block: 12px; }
+.application-page>header .brand img { width: 160px; }
+.application-page .formpage { width: min(820px, calc(100% - 32px)); padding-block: 24px 40px; }
+.application-heading h1 { font-size: clamp(28px, 6.6vw, 40px); line-height: 1.1; margin: 0 0 10px; }
+.application-heading p { color: var(--muted); font-size: 13px; line-height: 1.55; margin: 0; }
+.application-page .typeform-container { margin-top: 16px; border: 1px solid var(--line); }
+.application-page .typeform-container iframe { height: max(460px, calc(100svh - 185px)); background: var(--ink); }
+.case-card .case-story { margin-bottom: 26px; }
+.featured-quote .testimonial-attribution a { text-decoration: underline; text-underline-offset: 4px; }
+@media (min-width: 900px) {
+  .application-page .formpage { padding-top: 32px; }
+  .application-page .typeform-container iframe { height: max(560px, calc(100svh - 225px)); }
+}

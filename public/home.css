@@ -164,3 +164,11 @@
   .home-page .footer-top { align-items: flex-start; }
   .home-page .site-footer .brand img { width: 160px; }
 }
+
+.home-page main>.operating-proof { padding-block: 38px; }
+.home-page .operating-proof .eyebrow { color: var(--orange); margin-bottom: 12px; }
+.home-page .operating-proof h2 { font-size: clamp(42px, 10vw, 66px); margin-bottom: 16px; }
+.home-page .operating-proof h2>span { color: var(--paper); }
+.home-page .operating-proof>p:not(.eyebrow) { max-width: 620px; color: var(--body-copy); font-size: 17px; line-height: 1.6; margin-bottom: 6px; }
+.home-page .case-story dt { margin-top: 18px; }
+.home-page .case-metrics { border-top: 1px solid var(--line); padding-top: 22px; }
