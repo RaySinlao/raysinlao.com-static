@@ -690,3 +690,8 @@ input:focus, textarea:focus, select:focus { border-color: var(--orange); backgro
 }
 
 .application-page .application-expectation { color: var(--muted); font-size: 14px; line-height: 1.6; margin-top: 18px; }
+
+/* Keyboard shortcut stays visible above the hero and menu when focused. */
+.skip-link { position: fixed; top: 12px; left: 12px; z-index: 1000; padding: 14px 20px; background: var(--paper); color: var(--ink); border-radius: 6px; font-weight: 600; transform: translateY(calc(-100% - 24px)); }
+.skip-link:focus { transform: translateY(0); }
+#main-content:focus { outline: none; }
