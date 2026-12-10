@@ -81,8 +81,6 @@
 .home-page .deliverables { font-size: 16px; line-height: 1.6; gap: 10px; margin: 24px 0; padding-left: 19px; color: var(--body-copy); }
 .home-page .offer-detail .duration { font-size: 14px; line-height: 1.6; }
 .home-page .offer-action { display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 16px; margin-top: 26px; }
-.home-page .price { font-size: 32px; line-height: 1.15; letter-spacing: -.045em; }
-.home-page .price>span { font-size: 13px; margin-top: 5px; }
 .home-page .text-link { display: inline-flex; align-items: center; font-size: 14px; line-height: 1.5; min-height: 44px; padding-block: 10px; }
 .home-page .apply-strip { margin-top: 32px; padding-top: 30px; border-top: 1px solid var(--line); gap: 28px; }
 .home-page .apply-strip p { font-size: 16px; line-height: 1.65; margin-bottom: 22px; }
@@ -155,8 +153,6 @@
   .home-page .offers>article { grid-template-columns: 1fr 1.15fr .75fr; gap: 48px; padding-block: 42px; }
   .home-page .offer-action { flex-direction: column; align-items: flex-end; justify-content: center; gap: 16px; margin-top: 0; }
   .home-page .deliverables { margin-top: 0; }
-  .home-page .price { font-size: 36px; }
-  .home-page .price>span { display: block; text-align: right; }
   .home-page .story-grid { gap: 80px; }
   .home-page .idea-grid { gap: 80px; }
   .home-page .faq .wrap { grid-template-columns: 1fr 1.1fr; gap: 0 80px; }

@@ -70,8 +70,6 @@ article { padding-block: 28px; border-bottom: 1px solid var(--line); }
 .offer-detail>p { color: #cccac5; font-size: 15px; }
 .duration { font-size: 13px; color: var(--muted); }
 .offer-action { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 23px; }
-.price { font-size: 29px; letter-spacing: -1px; line-height: 1; margin: 0; }
-.price>span { display: block; font-size: 12px; letter-spacing: 0; margin-top: 7px; color: var(--muted); }
 .text-link { font-size: 13px; border-bottom: 1px solid var(--orange); padding-block: 8px; white-space: nowrap; }
 .text-link>span { color: var(--orange); margin-left: 8px; }
 .apply-strip { margin-top: 30px; }
@@ -139,7 +137,6 @@ form small { color: var(--muted); font-size: 12px; }
   .process { grid-template-columns: 1fr 1fr; gap: 60px; margin-left: 0; margin-top: 0; }
   .work, .idea { padding-block: 85px; }
   .offer-action { justify-content: flex-start; gap: 40px; }
-  .price>span { display: inline; font-size: 13px; }
   .apply-strip { display: flex; align-items: center; justify-content: space-between; gap: 30px; }
   .apply-strip .button { width: auto; }
   .story-grid { grid-template-columns: .85fr 1fr; gap: 60px; align-items: center; }
@@ -172,7 +169,6 @@ form small { color: var(--muted); font-size: 12px; }
   .offer-name p { margin-bottom: 0; }
   .offer-detail p { margin-bottom: 14px; }
   .offer-action { display: flex; flex-direction: column; align-items: flex-end; justify-content: center; margin-top: 0; gap: 20px; }
-  .price { font-size: 36px; }
   .apply-strip { margin-top: 40px; }
   .story-grid { gap: 100px; }
   .story h2 { font-size: 68px; }
